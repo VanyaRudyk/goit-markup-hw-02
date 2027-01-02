@@ -11,7 +11,7 @@
   text-align: center;
 }
 
-#hero button {
+.hero-btn {
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
@@ -20,7 +20,7 @@
   background-color: #4d5ae5;
 }
 
-#hero button:hover, 
-#hero button:focus {
+.hero-btn:hover,
+.hero-btn:focus {
   background-color: #404bbf;
 }
