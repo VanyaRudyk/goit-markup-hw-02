@@ -1,11 +1,11 @@
-#header {
+.header {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #2e2f42;
 }
 
-#header .logo {
+.header .logo {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -16,7 +16,7 @@
   color: #2e2f42;
 }
 
-#header .logo span {
+.header .logo span {
   color: #4d5ae5;
 }
 
@@ -25,16 +25,16 @@
   color: #2e2f42;
 }
 
-address a {
+.address a {
   color: #434455;
   font-weight: 400;
   font-style: normal;
 }
 
 .nav-menu a:hover,
-address a:hover,
+.address a:hover,
 .nav-menu a:focus,
-address a:focus {
+.address a:focus {
   color: #404bbf;
 }
 

@@ -1,8 +1,8 @@
-#footer {
+.footer {
   background: #2e2f42;
 }
 
-#footer .logo {
+.footer .logo {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -12,11 +12,11 @@
   color: #f4f4fd;
 }
 
-#footer .logo span {
+.footer .logo span {
   color: #4d5ae5;
 }
 
-#footer p {
+.footer p {
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;

@@ -1,9 +1,9 @@
-#hero {
+.hero {
   background-color: #2e2f42;
   color: #fff;
 }
 
-#hero h1 {
+.hero h1 {
   font-weight: 700;
   font-size: 56px;
   line-height: 1.07143;
